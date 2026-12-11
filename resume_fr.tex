@@ -1,0 +1,146 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% CV professionnel
+%
+% Ce fichier utilise resume.cls, qui doit se trouver dans le même répertoire.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{resume}
+\usepackage[a4paper,left=0.40in,top=0.3in,right=0.75in,bottom=0.1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{fontawesome}
+\usepackage{times}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=accent}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+\name{Cristiano Ulondu Mendes}
+%\photo{photo_Cristiano.jpg}
+
+\address{\faMapMarker{ 20 boulevard Thomas Gobert, 91120 Palaiseau, France}}
+\address{\faEnvelope{ cristiano.ulondumendes@telecom-paris.fr} \quad \faPhone{ +33 06 05 96 41 84}}
+\address{\faFlag{ Nationalité : bissau-guinéenne}}
+\address{\faGlobe{ \href{https://cristiano-ulondu-mendes.github.io/personal-website}{cristiano-ulondu-mendes.github.io/personal-website}}}
+
+\begin{document}
+
+\begin{rSection}{Formation}
+
+\texttt{Doctorat en traitement du signal et des images} \hfill \texttt{\em Palaiseau, France}
+\\ \texttt{Thèse : Apprentissage profond pour le traitement et l'analyse de données radar à synthèse d'ouverture (SAR)} \hfill \texttt{\em 2023 -- aujourd'hui}
+\\ \texttt{Thèmes : débruitage SAR polarimétrique et interférométrique, reconstruction tomographique SAR}
+\\ \texttt{\textcolor{cyan}{\textit{LTCI, Télécom Paris, Institut Polytechnique de Paris}}}
+
+\texttt{Master Mathématiques, données et apprentissage} \hfill \texttt{\em Paris, France}
+\\ \texttt{Parcours : mathématiques, modélisation, apprentissage} \hfill \texttt{\em 2021 -- 2022}
+\\ \texttt{\textcolor{cyan}{\textit{Université Paris Cité}}}
+\\ avec la plus haute distinction
+
+\texttt{Licence en mathématiques fondamentales et appliquées} \hfill \texttt{\em Paris, France}
+\\ \texttt{\textcolor{cyan}{\textit{Université Paris Cité}}} \hfill \texttt{\em 2020 -- 2021}
+\\ avec mention
+
+\end{rSection}
+
+\begin{rSection}{Compétences}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+\texttt{Langages} : \ & \texttt{Python, MATLAB,} \LaTeX \\
+\texttt{Bibliothèques} : \ & \texttt{PyTorch, NumPy, SciPy, OpenCV} \\
+\texttt{Recherche} : \ & \texttt{apprentissage profond, problèmes inverses, reconstruction parcimonieuse,} \\
+ & \texttt{méthodes variationnelles, imagerie SAR, polarimétrie, tomographie} \\
+\texttt{Outils} : \ & \texttt{Git, GitLab, calcul haute performance (HPC)} \\
+\texttt{Systèmes} : \ & \texttt{Linux, Windows}
+\end{tabular}
+
+\end{rSection}
+
+\begin{rSection}{Expérience}
+\begin{itemize}
+
+\item \texttt{Projet de semestre de Master 1} \hfill \texttt{\em 01/02/21 -- 17/05/21}\\
+\texttt{Université Paris Cité, France}
+
+\texttt{Sujet : État de l'art des méthodes de résolution de problèmes inverses en imagerie médicale}
+
+\texttt{Missions :}
+\begin{itemize}
+    \item \texttt{étude bibliographique des méthodes d'inversion pour l'imagerie tomographique}
+    \item \texttt{implémentation de méthodes variationnelles et comparaison sur des données simulées (fantôme de Shepp-Logan)}
+\end{itemize}
+
+\texttt{Compétences développées :}
+\begin{itemize}
+    \item \texttt{recherche bibliographique et analyse critique d'articles scientifiques}
+    \item \texttt{implémentation numérique et évaluation de méthodes mathématiques}
+    \item \texttt{compréhension des problèmes inverses et des approches variationnelles}
+\end{itemize}
+
+\item \texttt{Stage de fin d'études} \hfill \texttt{\em 01/03/22 -- 31/08/22}\\
+\texttt{Laboratoire Traitement et Communication de l'Information (LTCI), Télécom Paris, France}
+
+\texttt{Sujet : Étude d'approches variationnelles pour le débruitage multi-temporel d'images radar à synthèse d'ouverture (SAR) polarimétriques.}
+
+\texttt{Missions :}
+\begin{itemize}
+    \item \texttt{étude bibliographique sur l'imagerie SAR}
+    \item \texttt{portage en Python du code MATLAB d'un algorithme de débruitage SAR mono-date (MuLoG)}
+    \item \texttt{propositions pour étendre aux images SAR polarimétriques une méthode de débruitage multi-temporel initialement conçue pour des images SAR à un canal (RABASAR)}
+    \item \texttt{proposition de solutions pour prendre en compte la corrélation spatiale du bruit lors du débruitage d'images SAR réelles}
+\end{itemize}
+
+\texttt{Compétences développées :}
+\begin{itemize}
+    \item \texttt{programmation scientifique en Python et MATLAB}
+    \item \texttt{adaptation et implémentation de méthodes issues de la littérature scientifique}
+    \item \texttt{traitement d'images et modélisation statistique du bruit}
+    \item \texttt{recherche autonome et résolution de problèmes}
+\end{itemize}
+
+\item \texttt{Ingénieur de recherche} \hfill \texttt{\em 15/10/22 -- 31/08/23}\\
+\texttt{Laboratoire Traitement et Communication de l'Information (LTCI), Télécom Paris, France}
+
+\texttt{Sujet : Prolongation du stage de fin d'études}
+
+\texttt{Missions :}
+\begin{itemize}
+    \item \texttt{rédaction d'un premier article scientifique à partir des résultats du stage}
+    \item \texttt{réponse aux commentaires des évaluateurs par des clarifications et des expériences complémentaires}
+\end{itemize}
+
+\texttt{Compétences développées :}
+\begin{itemize}
+    \item \texttt{rédaction scientifique et publication}
+    \item \texttt{conception d'expériences et évaluation quantitative}
+    \item \texttt{analyse critique et interprétation de résultats de recherche}
+    \item \texttt{réponse aux évaluations par les pairs}
+\end{itemize}
+
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{Publications}
+
+\textbf{Articles de revue}
+\begin{itemize}
+\item \texttt{C. Ulondu Mendes, L. Denis, C. Kervazo, F. Tupin, ``Fast tomographic SAR inversion by unrolling a greedy algorithm for sparse reconstruction,'' \textit{soumis à IEEE Transactions on Geoscience and Remote Sensing}, juin 2026. [Prépublication : hal-05609504]}
+
+\item \texttt{C. Ulondu Mendes, E. Dalsasso, L. Denis, F. Tupin, ``POLSAR2POLSAR: A semi-supervised despeckling algorithm for polarimetric SAR images,'' \textit{ISPRS Journal of Photogrammetry and Remote Sensing}, 2025. DOI : 10.1016/j.isprsjprs.2025.01.008}
+
+\item \texttt{C. Ulondu Mendes, L. Denis, C. Deledalle, F. Tupin, ``Robustness to spatially-correlated speckle in Plug-and-Play PolSAR despeckling,'' \textit{IEEE Transactions on Geoscience and Remote Sensing}, 2024. DOI : 10.1109/TGRS.2024.3432180}
+\end{itemize}
+
+\textbf{Conférences et ateliers}
+\begin{itemize}
+\item \texttt{C. Ulondu Mendes, L. Denis, C. Kervazo, F. Tupin, ``Leveraging LiDAR datasets to improve SAR tomography: a diffusion model approach,'' \textit{14th IAPR Workshop on Pattern Recognition in Remote Sensing}, Lyon, France, août 2026.}
+
+\item \texttt{C. Ulondu Mendes, L. Denis, C. Kervazo, F. Tupin, ``Reconstruction 3D en tomographie radar : apprentissage profond basé sur un Matching Pursuit déroulé,'' \textit{GRETSI 2025}, Strasbourg, France, août 2025.}
+
+\item \texttt{C. Ulondu Mendes, L. Denis, F. Tupin, ``Schéma Plug-and-Play robuste à la corrélation spatiale du speckle pour le filtrage des données SAR polarimétriques,'' \textit{GRETSI 2023}, Grenoble, France, août 2023.}
+\end{itemize}
+
+\end{rSection}
+
+\end{document}
